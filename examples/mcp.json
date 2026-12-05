@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "agentnative": { "type": "http", "url": "https://agentnative.dennery.ai/mcp" },
+    "agentnative-ask": { "type": "http", "url": "https://agentnative.dennery.ai/mcp/ask" },
+    "agentnative-current": { "type": "http", "url": "https://agentnative.dennery.ai/mcp/current" },
+    "agentnative-sanctions": { "type": "http", "url": "https://agentnative.dennery.ai/mcp/sanctions" },
+    "agentnative-live": { "type": "http", "url": "https://agentnative.dennery.ai/mcp/live" }
+  }
+}
