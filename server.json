@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.cazimedia.agentnative/data-exchange",
+  "title": "AgentNative data exchange by Dennery",
+  "description": "Data exchange for agents: SEC filings, courts, recalls, sanctions, CPI, live parking. Query fee.",
+  "version": "0.6.1",
+  "websiteUrl": "https://dennery.ai/agentnative",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentnative.dennery.ai/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "privacyPolicyUrl": "https://cazimedia.com/privacy.html",
+      "termsOfServiceUrl": "https://cazimedia.com/terms.html",
+      "supportUrl": "mailto:info@cazimedia.com"
+    }
+  }
+}
